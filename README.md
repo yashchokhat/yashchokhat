@@ -1,10 +1,10 @@
 <h1 align="center">Yash Chokhat</h1>
-<p align="center">I build developer tools for local cloud environments, containers and AI agents.</p>
+<p align="center">I build developer tools for cloud, dev-ops, native MACOS/Linux and AI agents.</p>
 
 <a href="./night-run.mp4"><img src="./night-run.gif" width="100%" alt="Night Run — two race cars trading the lead against a sunset skyline" /></a>
 
 <p align="center">
-  <a href="./night-run.mp4"><strong>Night Run</strong> · Full HD · 60 fps</a>
+  <a href="./night-run.mp4"><strong>Night Run</strong></a>
 </p>
 
 <h2 align="center">GitHub activity</h2>
