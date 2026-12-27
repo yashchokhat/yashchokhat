@@ -1,20 +1,22 @@
 <h1 align="center">Yash Chokhat</h1>
-<p align="center">I build tools for local cloud development, container automation and AI agents.</p>
+<p align="center">I build developer tools for local cloud environments, containers and AI agents.</p>
+
+<a href="./night-run.mp4"><img src="./night-run.gif" width="100%" alt="Night Run — two race cars trading the lead against a sunset skyline" /></a>
 
 <p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=yashchokhat&amp;label=Profile%20views&amp;color=2563eb&amp;style=flat-square" />
-  <a href="https://github.com/yashchokhat?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/yashchokhat?label=Followers&amp;style=flat-square&amp;color=2563eb" /></a>
-  <a href="https://github.com/yashchokhat?tab=repositories"><img alt="Public repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyashchokhat&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=flat-square&amp;color=2563eb" /></a>
-  <a href="https://github.com/yashchokhat?tab=repositories&amp;sort=stargazers"><img alt="Stars earned" src="https://img.shields.io/github/stars/yashchokhat?label=Stars%20earned&amp;style=flat-square&amp;color=2563eb" /></a>
+  <a href="./night-run.mp4"><strong>Night Run</strong> · Full HD · 60 fps</a>
 </p>
 
-## GitHub activity
+<h2 align="center">GitHub activity</h2>
 
 <p align="center">
-  <img width="100%" alt="Contributions by day over the past month" src="https://github-readme-activity-graph.vercel.app/graph?username=yashchokhat&amp;theme=github-compact&amp;hide_border=true&amp;hide_title=true&amp;area=true" />
+  <img width="100%" alt="Daily contributions over the past month" src="https://github-readme-activity-graph.vercel.app/graph?username=yashchokhat&amp;bg_color=0d1326&amp;color=b5c5ef&amp;line=66d9ff&amp;point=ff977a&amp;hide_border=true&amp;hide_title=true&amp;area=true&amp;area_color=4261bb" />
 </p>
 <p align="center">
-  <img width="56%" alt="Total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=yashchokhat&amp;theme=github-dark-blue&amp;hide_border=true" />
+  <img width="56%" alt="Total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=yashchokhat&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1326&amp;ring=66D9FF&amp;fire=FF977A&amp;currStreakLabel=66D9FF" />
   <img width="41%" alt="Most frequently committed languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yashchokhat&amp;theme=github_dark" />
 </p>
-# yashchokhat
+
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=yashchokhat&amp;label=Profile%20views&amp;color=4261bb&amp;style=flat-square" />
+</p>
