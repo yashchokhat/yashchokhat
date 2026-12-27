@@ -1,11 +1,7 @@
 <h1 align="center">Yash Chokhat</h1>
-<p align="center">I build developer tools for cloud, dev-ops, native MACOS/Linux and AI agents.</p>
+<p align="center">I build cloud and DevOps tools, native apps for macOS and Linux, and AI agents.</p>
 
-<a href="./night-run.mp4"><img src="./night-run.gif" width="100%" alt="Night Run — two race cars trading the lead against a sunset skyline" /></a>
-
-<p align="center">
-  <a href="./night-run.mp4"><strong>Night Run</strong></a>
-</p>
+[![Night Run — two race cars at sunset. Click for the full HD video.](https://raw.githubusercontent.com/yashchokhat/yashchokhat/HEAD/night-run.gif)](https://github.com/yashchokhat/yashchokhat/blob/HEAD/night-run.mp4)
 
 <h2 align="center">GitHub activity</h2>
 
